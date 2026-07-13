@@ -58,11 +58,15 @@ def transformar_datos_a_dataframe(
     """
     if not peliculas:
         print("No hay datos para transformar.")
-        return pd.DataFrame()  # Retorna un DataFrame vacío si no hay datos
+        return pd.DataFrame()  
 
     df = pd.DataFrame(peliculas)
     df = df[list(COLUMNAS_RENOMBRADAS.keys())]
     df = df.rename(columns=COLUMNAS_RENOMBRADAS)
+
+    # OJO: sobrescribimos la misma columna, no creamos una nueva.
+    # Así "Fecha de Estreno" pasa a ser datetime de verdad, y todo.
+    # el resto del código que la use ya la encuentra convertida.
     df["Fecha de Estreno"] = pd.to_datetime(
         df["Fecha de Estreno"], errors="coerce"
     )
@@ -72,6 +76,7 @@ def transformar_datos_a_dataframe(
 
     df["Puntuación Promedio"] = df["Puntuación Promedio"].round(1)
 
+    # Ahora sí funciona: "Fecha de Estreno" ya es datetime en este punto.
     df["Año de Estreno"] = df["Fecha de Estreno"].dt.year
 
     return df.reset_index(drop=True)
