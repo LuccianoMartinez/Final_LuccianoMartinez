@@ -1,0 +1,413 @@
+[
+    {
+        "adult": false,
+        "backdrop_path": "/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
+        "genre_ids": [
+            27,
+            53
+        ],
+        "id": 1339713,
+        "title": "Obsesión",
+        "original_language": "en",
+        "original_title": "Obsession",
+        "overview": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Niki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+        "popularity": 706.7361,
+        "poster_path": "/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+        "release_date": "2026-05-13",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.277,
+        "vote_count": 2722
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+        "genre_ids": [
+            16,
+            10751,
+            35,
+            12
+        ],
+        "id": 1084244,
+        "title": "Toy Story 5",
+        "original_language": "en",
+        "original_title": "Toy Story 5",
+        "overview": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+        "popularity": 679.9618,
+        "poster_path": "/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
+        "release_date": "2026-06-17",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.4,
+        "vote_count": 572
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/s6ly8laenkHWlIBRkLSfIuEMLC6.jpg",
+        "genre_ids": [
+            878,
+            53
+        ],
+        "id": 1275779,
+        "title": "El día de la revelación",
+        "original_language": "en",
+        "original_title": "Disclosure Day",
+        "overview": "Entre conspiraciones gubernamentales y avances tecnológicos, toda la humanidad está a punto de conocer la verdad sobre la existencia extraterrestre y su devenir.",
+        "popularity": 516.3681,
+        "poster_path": "/pigU63pWFuXkq2MBc865GpFG4UP.jpg",
+        "release_date": "2026-06-10",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.7,
+        "vote_count": 857
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+        "genre_ids": [
+            35,
+            27
+        ],
+        "id": 1273221,
+        "title": "Scary Movie",
+        "original_language": "en",
+        "original_title": "Scary Movie",
+        "overview": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el Core Four están de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
+        "popularity": 397.9695,
+        "poster_path": "/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
+        "release_date": "2026-06-03",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.407,
+        "vote_count": 442
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/mCpwRayjXMFzKHbjbzc5JRKfq1O.jpg",
+        "genre_ids": [
+            27,
+            9648,
+            878
+        ],
+        "id": 1083381,
+        "title": "Backrooms",
+        "original_language": "en",
+        "original_title": "Backrooms",
+        "overview": "Una puerta extraña aparece en el sótano de una sala de exposición de muebles.",
+        "popularity": 387.1929,
+        "poster_path": "/u3CfgxtnZRxbIm8JuVTzt3DXQhg.jpg",
+        "release_date": "2026-05-27",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.819,
+        "vote_count": 994
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/Af907x5h9W1wVis8XrSd7ynTWuy.jpg",
+        "genre_ids": [
+            35,
+            18
+        ],
+        "id": 1314481,
+        "title": "El diablo viste de Prada 2",
+        "original_language": "en",
+        "original_title": "The Devil Wears Prada 2",
+        "overview": "Sigue la lucha de Miranda Priestly contra Emily Charlton, su exasistente convertida en ejecutiva rival, mientras compiten por los ingresos por publicidad en medio de la decadencia de los medios impresos y Miranda se acerca a la jubilación.",
+        "popularity": 310.3829,
+        "poster_path": "/sz687EF7yJMS4VNEdHKT9ebkhA9.jpg",
+        "release_date": "2026-04-29",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.065,
+        "vote_count": 1422
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+        "genre_ids": [
+            28,
+            80,
+            53
+        ],
+        "id": 1280738,
+        "title": "The Furious",
+        "original_language": "zh",
+        "original_title": "火遮眼",
+        "overview": "Rainy, hija del experto en artes marciales Wang Wei, es secuestrada por una red de tráfico de menores. En un frenético intento de recuperarla, el padre se lanza a la guerra, enfrentándose a numerosos obstáculos mientras lucha contra criminales y policías corruptos. En el camino conoce a Navin, un periodista en busca de su esposa desaparecida. Ambos despliegan sus habilidades de combate mientras aprenden las virtudes de la confianza mutua.",
+        "popularity": 287.3053,
+        "poster_path": "/ryOVzYoGhiOn4QtkwSa8pUTivPO.jpg",
+        "release_date": "2026-06-10",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.525,
+        "vote_count": 163
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+        "genre_ids": [
+            27,
+            53
+        ],
+        "id": 1368314,
+        "title": "El pasajero nocturno",
+        "original_language": "en",
+        "original_title": "Passenger",
+        "overview": "Después de presenciar un brutal accidente nocturno en la carretera, una joven pareja comprende que algo los ha seguido. Una presencia demoníaca, conocida como El Pasajero Nocturno, se ha unido a ellos y no se detendrá hasta reclamarlos a ambos, convirtiendo su viaje en una auténtica pesadilla.",
+        "popularity": 264.1156,
+        "poster_path": "/iX8D97TG8gVvHZ8S4clcdpCX7Uv.jpg",
+        "release_date": "2026-05-20",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.922,
+        "vote_count": 303
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/1x9e0qWonw634NhIsRdvnneeqvN.jpg",
+        "genre_ids": [
+            10749
+        ],
+        "id": 1523145,
+        "title": "Tu corazón se romperá",
+        "original_language": "ka",
+        "original_title": "Твоё сердце будет разбито",
+        "overview": "Polina, una estudiante de secundaria, encuentra un salvavidas inesperado frente al acoso que sufre en su nuevo instituto. Para frenar el bullying, sella un pacto con Bars, el cabecilla de los abusadores: él fingirá ser su novio y se convertirá en su protector, pero a cambio, ella tendrá que obedecerle en todo lo que él le pida.  Lo que empieza como un juego de supervivencia se complica cuando la química entre los dos se vuelve real. Sin embargo, su historia tiene los días contados: tanto sus familias como sus propios compañeros harán lo imposible por dinamitar una relación que nadie aprueba.",
+        "popularity": 227.8255,
+        "poster_path": "/7wIBfBl2gejt6xHxNSK0reVIm7E.jpg",
+        "release_date": "2026-03-26",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.141,
+        "vote_count": 110
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/qJ2KSHJhlFvASBMLbGuP7OFMaFg.jpg",
+        "genre_ids": [
+            53,
+            28,
+            80
+        ],
+        "id": 1413976,
+        "title": "Citizen Vigilante",
+        "original_language": "en",
+        "original_title": "Citizen Vigilante",
+        "overview": "Un hombre decide impartir justicia por su cuenta. Su cruzada lo convierte en un fenómeno de las redes sociales, pero también lo enfrenta al jefe de policía de la ciudad.",
+        "popularity": 227.3836,
+        "poster_path": "/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg",
+        "release_date": "2026-06-19",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.489,
+        "vote_count": 236
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/ltaMOWWmKx34SHRhPdiwrosdnmo.jpg",
+        "genre_ids": [
+            10751,
+            14,
+            35,
+            12
+        ],
+        "id": 1108427,
+        "title": "Vaiana",
+        "original_language": "en",
+        "original_title": "Moana",
+        "overview": "Versión de imagen real de la película de animación de 2016 'Vaiana'.",
+        "popularity": 210.0539,
+        "poster_path": "/wC27PIEqSthbUhaVMdYEhaTzYmo.jpg",
+        "release_date": "2026-07-08",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.227,
+        "vote_count": 64
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/szKv713FcUXx6hcfdY369vtkmzr.jpg",
+        "genre_ids": [
+            27,
+            53
+        ],
+        "id": 1127384,
+        "title": "En mar abierto",
+        "original_language": "en",
+        "original_title": "Deep Water",
+        "overview": "Un avión comercial en ruta de Los Ángeles a Shanghai se ve obligado a realizar un aterrizaje de emergencia en aguas infestadas de tiburones.",
+        "popularity": 196.0212,
+        "poster_path": "/2yXnZvLxfi0paO0HnjpO4rLfocr.jpg",
+        "release_date": "2026-04-30",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.287,
+        "vote_count": 188
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+        "genre_ids": [
+            10402,
+            18
+        ],
+        "id": 936075,
+        "title": "Michael",
+        "original_language": "en",
+        "original_title": "Michael",
+        "overview": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+        "popularity": 165.3574,
+        "poster_path": "/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+        "release_date": "2026-04-22",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.704,
+        "vote_count": 3433
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+        "genre_ids": [
+            878,
+            12
+        ],
+        "id": 687163,
+        "title": "Proyecto Salvación",
+        "original_language": "en",
+        "original_title": "Project Hail Mary",
+        "overview": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+        "popularity": 160.3584,
+        "poster_path": "/fj1FAiS6OHidg1O1T6z2356fD6u.jpg",
+        "release_date": "2026-03-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.669,
+        "vote_count": 5958
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/zfbjgQE1uSd9wiPTX4VzsLi0rGG.jpg",
+        "genre_ids": [
+            18,
+            80
+        ],
+        "id": 278,
+        "title": "Cadena perpetua",
+        "original_language": "en",
+        "original_title": "The Shawshank Redemption",
+        "overview": "Acusado del asesinato de su mujer, Andrew Dufresne, tras ser condenado a cadena perpetua, es enviado a la prisión de Shawshank. Con el paso de los años conseguirá ganarse la confianza del director del centro y el respeto de sus compañeros presidiarios, especialmente de Red, el jefe de la mafia de los sobornos.",
+        "popularity": 155.0866,
+        "poster_path": "/uRRTV7p6l2ivtODWJVVAMRrwTn2.jpg",
+        "release_date": "1994-09-23",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.725,
+        "vote_count": 30744
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/mVHyU4pnu9b2LWByPGGM0GGCA1v.jpg",
+        "genre_ids": [
+            28,
+            53
+        ],
+        "id": 1279493,
+        "title": "The Get Out",
+        "original_language": "en",
+        "original_title": "The Get Out",
+        "overview": "El dueño de un club nocturno está a punto de dejar atrás su peligroso pasado para volver a vivir con su novia. Cuando unos pistoleros enmascarados le roban y se ve acorralado por despiadados cárteles, llega un misterioso hombre interesado en comprar el negocio. Con el peligro acechándole por todos lados, deberá atravesar una mortífera red de engaños, poder y supervivencia, de la que escapar puede que ya no sea una opción.",
+        "popularity": 143.5116,
+        "poster_path": "/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
+        "release_date": "2026-06-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.343,
+        "vote_count": 35
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/uLu8zcwmR7qjkkF3zkScm6Sjh2v.jpg",
+        "genre_ids": [
+            18
+        ],
+        "id": 5721,
+        "title": "Vixen!",
+        "original_language": "en",
+        "original_title": "Vixen!",
+        "overview": "Vixen Palmer vive en las montañas rocosas del Canadá. Su marido Tom, piloto de avioneta, se dedica a traer gente a la zona que quieren pasar unos días disfrutando de la pesca y la caza. Y como Vixen pasa tanto tiempo sola, buscará entretenerse como más le gusta.",
+        "popularity": 142.8431,
+        "poster_path": "/9KMZWDA3xTrlgrScqdMisINQmsh.jpg",
+        "release_date": "1968-10-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 104
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/4EAAwpylq313qrDqpCxulUrXBNF.jpg",
+        "genre_ids": [
+            28,
+            14,
+            12
+        ],
+        "id": 931285,
+        "title": "Mortal Kombat II",
+        "original_language": "en",
+        "original_title": "Mortal Kombat II",
+        "overview": "Los campeones favoritos de los fans, ahora acompañados por el propio Johnny Cage, se enfrentan cara a cara en la definitiva y sangrienta batalla a muerte para vencer al oscuro régimen de Shao Kahn, que amenaza la existencia del Reino de la Tierra y a sus defensores.",
+        "popularity": 140.0412,
+        "poster_path": "/ivVKHht5jutNGnObn1y5sSDrAXn.jpg",
+        "release_date": "2026-05-06",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.985,
+        "vote_count": 1960
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+        "genre_ids": [
+            10751,
+            35,
+            12,
+            14,
+            16
+        ],
+        "id": 1226863,
+        "title": "Super Mario Galaxy la película",
+        "original_language": "en",
+        "original_title": "The Super Mario Galaxy Movie",
+        "overview": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
+        "popularity": 137.2353,
+        "poster_path": "/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
+        "release_date": "2026-04-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.251,
+        "vote_count": 3038
+    },
+    {
+        "adult": false,
+        "backdrop_path": "/sS3zGYFPcfM5pArVNWl6qLyaSmU.jpg",
+        "genre_ids": [
+            16,
+            28,
+            12,
+            14
+        ],
+        "id": 980431,
+        "title": "La leyenda de Aang: El último Airbender",
+        "original_language": "en",
+        "original_title": "Avatar Aang: The Last Airbender",
+        "overview": "Película de animación que seguirá a Aang y sus amigos, ahora como jóvenes adultos, varios años después de los acontecimientos del final de 'Avatar: The Last Airbender'.",
+        "popularity": 127.7757,
+        "poster_path": "/iMsORWhD8MawINagL6kvpDVAtS.jpg",
+        "release_date": "2026-07-25",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0.0,
+        "vote_count": 0
+    }
+]
